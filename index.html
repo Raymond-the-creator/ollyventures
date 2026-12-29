@@ -1,0 +1,336 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ffffff">
+  <title>Ollyventures | Everyday wear and jewelry in Sapele</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --green: #21b56f;
+      --green-dark: #16825b;
+      --ink: #26262b;
+      --muted: #59645b;
+      --soft-green: #eaf8f1;
+      --line: #e2e8e3;
+      --muted-gold: #C9A227;
+      --biege: #E8DDD0;
+      --black: #0e0e0e;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      background: var(--biege);
+      color: var(--ink);
+      font-family: "Jost", Arial, sans-serif;
+      font-size: 1rem;
+      line-height: 1.5;
+    }
+
+    a {
+      color: inherit;
+    }
+
+    .wrap {
+      width: min(100% - 2rem, 1100px);
+      margin-inline: auto;
+    }
+
+    .site-header {
+      border-bottom: 1px solid var(--line);
+    }
+
+    .header-content {
+      min-height: 76px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+    }
+
+    .brand {
+      color: var(--ink);
+      border-top: 4px inset var(--soft-green);
+      border-bottom: 4px outset var(--green);
+      padding: 0.25rem 0.5rem;
+      border-radius: 8px;
+      font-size: clamp(1.45rem, 5vw, 2rem);
+      font-weight: bold;
+      letter-spacing: 0.08em;
+      text-decoration: none;
+      text-transform: uppercase;
+}
+
+    .button {
+      min-height: 48px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 0.7rem 1rem;
+      border: 0;
+      border-radius: 8px;
+      background: var(--green);
+      color: #fff;
+      font: inherit;
+      font-weight: 700;
+      text-align: center;
+      text-decoration: none;
+      cursor: pointer;
+    }
+
+    .button:hover,
+    .button:focus-visible {
+      background: var(--muted-gold);
+    }
+
+    .hero {
+      padding-block: clamp(1.5rem, 10vw, 3rem);
+      margin-block: clamp(1.5rem, 10vw, 3rem);
+      text-align: center;
+      color: var(--ink);
+      background: var(--biege);
+      border: 4px solid var(--muted);
+      border-radius: 15% 20px;
+      
+    }
+
+    .hero h1 {
+      max-width: 720px;
+      margin: 0 auto 1.25rem;
+      font-size: clamp(1.8rem, 7vw, 3rem);
+      line-height: 1.15;
+      letter-spacing: -0.035em;
+    }
+
+    .products-section {
+      padding-block: 0 3rem;
+      background: var(--soft-green);
+      border-radius: 10px;
+      padding: 1.25rem;
+    }
+
+    .products-section h2 {
+      margin: 0 0 1.25rem;
+      font-size: clamp(1.8rem, 5vw, 3rem);
+      font-weight: bold;
+      text-transform: capitalize;
+     
+      .shop{
+        color: var(--black)
+      }
+
+      .our{
+        color: var(--muted-gold);
+      }
+
+      .products{
+        color: var(--green-dark);
+      }
+    }
+
+    .product-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 2rem;
+    }
+
+    .product-card {
+      width: 100%;
+      padding: 0.89rem;
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      background: var(--biege);
+    }
+
+    .photo-placeholder {
+      min-height: 125px;
+      display: grid;
+      place-items: center;
+      margin-bottom: 0.65rem;
+      border-radius: 7px;
+      background: var(--black);
+      color: var(--green-dark);
+      font-size: 2.7rem;
+      overflow: hidden;
+    }
+
+    .photo-placeholder img {
+      width: 100%;
+      height: 100%;
+      border-radius: 15px;
+      aspect-ratio: 1 / 1;
+      display: block;
+      object-fit: contain;
+      border-radius: 7px;
+    }
+
+    .product-card h3 {
+      min-height: 3em;
+      margin: 0 0 0.25rem;
+      font-size: 1rem;
+      line-height: 1.35;
+    }
+
+    .price {
+      margin: 0 0 0.75rem;
+      font-size: 1.05rem;
+      font-weight: 700;
+    }
+
+    .product-card .button {
+      width: 100%;
+    }
+
+    .site-footer {
+      padding-block: 1.5rem;
+      border-top: 1px solid var(--line);
+      background: var(--biege);
+    }
+
+    .site-footer h2 {
+      margin: 0 0 0.5rem;
+      font-size: 1.2rem;
+    }
+
+    .site-footer p {
+      margin: 0.25rem 0;
+      color: var(--muted);
+    }
+
+    .site-footer a {
+      color: var(--green-dark);
+      font-weight: 700;
+    }
+
+    .brand,
+.hero h1,
+.products-section h2,
+.site-footer h2 {
+  font-family: "Marcellus", Georgia, serif;
+  font-weight: 400;
+  letter-spacing: 0.02em;}
+
+
+    @media (min-width: 620px) {
+      .product-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 1rem;
+      }
+
+      .photo-placeholder {
+        min-height: 165px;
+      }
+
+      .product-card {
+        padding: 0.85rem;
+      }
+    }
+
+    @media (min-width: 900px) {
+      .product-grid {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+      }
+    }
+  </style>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600&family=Marcellus&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap header-content">
+      <a class="brand" href="#top">Ollyventures</a>
+      <a class="button" href="https://wa.me/2347064344320?text=Hello%2C%20I%20want%20to%20order%20from%20Ollyventures." target="_blank" rel="noopener noreferrer">Order on WhatsApp</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="wrap hero" aria-labelledby="welcome">
+      <h1 id="welcome">Everyday wears and lovely jewelry for the whole family, right here in Sapele.</h1>
+      <a class="button" href="https://wa.me/2347064344320?text=Hello%2C%20I%20want%20to%20see%20what%20is%20available." target="_blank" rel="noopener noreferrer">Chat with us</a>
+    </section>
+
+    <section class="wrap products-section" aria-labelledby="products-heading">
+      <h2 id="products-heading"><span class="shop">Shop</span> <span class="our">our</span> <span class="products">products</span></h2>
+      <div class="product-grid">
+        <article class="product-card">
+          <div class="photo-placeholder" role="img" aria-label="Singlet placeholder"><img src="moms-product-images\mens-singlet.jpg" alt="Men's Singlet"></div>
+          <h3>Men's Singlet</h3>
+          <p class="price">₦8,000 - ₦12,000</p>
+          <a class="button" href="https://wa.me/2347064344320?text=Hello%2C%20I%20want%20to%20order%20Men%27s%20Singlet.%0ASize%3A%20?" target="_blank" rel="noopener noreferrer">Order</a>
+        </article>
+
+        <article class="product-card">
+          <div class="photo-placeholder" role="img" aria-label="Boxers placeholder"><img src="moms-product-images\mens-boxers.jpg" alt="Men's Boxers"></div>
+          <h3>Men's Boxers</h3>
+          <p class="price">₦6,000 - ₦10,000</p>
+          <a class="button" href="https://wa.me/2347064344320?text=Hello%2C%20I%20want%20to%20order%20Men%27s%20Boxers.%0ASize%3A%20?" target="_blank" rel="noopener noreferrer">Order</a>
+        </article>
+
+        <article class="product-card">
+          <div class="photo-placeholder" role="img" aria-label="Women's singlet placeholder"><img src="moms-product-images\women-singlets.jpg" alt="Women's Singlet"></div>
+          <h3>Women's Singlet</h3>
+          <p class="price">₦4,000 - ₦8,000</p>
+          <a class="button" href="https://wa.me/2347064344320?text=Hello%2C%20I%20want%20to%20order%20Women%27s%20Singlet.%0ASize%3A%20?" target="_blank" rel="noopener noreferrer">Order</a>
+        </article>
+
+        <article class="product-card">
+          <div class="photo-placeholder" role="img" aria-label="Women's underwear placeholder"><img src="moms-product-images\women-underwears.jpg" alt="Women's Underwear"></div>
+          <h3>Women's Underwear</h3>
+          <p class="price">₦1,800 - ₦3,000</p>
+          <a class="button" href="https://wa.me/2347064344320?text=Hello%2C%20I%20want%20to%20order%20Women%27s%20Underwear.%0ASize%3A%20?" target="_blank" rel="noopener noreferrer">Order</a>
+        </article>
+
+        <article class="product-card">
+          <div class="photo-placeholder" role="img" aria-label="Children's singlet placeholder"><img src="moms-product-images\children-singlets.jpg" alt="Children's Singlet"></div>
+          <h3>Children's Singlet</h3>
+          <p class="price">₦3,000 - ₦5,000</p>
+          <a class="button" href="https://wa.me/2347064344320?text=Hello%2C%20I%20want%20to%20order%20Children%27s%20Singlet.%0AGender%3A%20%0AAge%3A%20" target="_blank" rel="noopener noreferrer">Order</a>
+        </article>
+
+        <article class="product-card">
+          <div class="photo-placeholder" role="img" aria-label="Children's underwear placeholder"><img src="moms-product-images\children-underwears.jpg" alt="Children's Underwear"></div>
+          <h3>Children's Underwear</h3>
+          <p class="price">₦2,500 - ₦5,000</p>
+          <a class="button" href="https://wa.me/2347064344320?text=Hello%2C%20I%20want%20to%20order%20Children%27s%20Underwear.%0AGender%3A%20%0AAge%3A%20" target="_blank" rel="noopener noreferrer">Order</a>
+        </article>
+
+        <article class="product-card">
+          <div class="photo-placeholder" role="img" aria-label="Necklace placeholder"><img src="moms-product-images\necklaces.jpg" alt="Necklace"></div>
+          <h3>Necklace</h3>
+          <p class="price">₦18,000 - ₦50,000</p>
+          <a class="button" href="https://wa.me/2347064344320?text=Hello%2C%20I%20want%20to%20order%20A%20Necklace%20" target="_blank" rel="noopener noreferrer">Order</a>
+        </article>
+
+        <article class="product-card">
+          <div class="photo-placeholder" role="img" aria-label="Rings and earrings placeholder"><img src="moms-product-images\earrings.jpg" alt="Rings and Earrings"></div>
+          <h3>Earrings</h3>
+          <p class="price">₦10,000 - ₦30,000</p>
+          <a class="button" href="https://wa.me/2347064344320?text=Hello%2C%20I%20want%20to%20order%20A%20Earrings%20" target="_blank" rel="noopener noreferrer">Order</a>
+        </article>
+
+        <article class="product-card">
+          <div class="photo-placeholder" role="img" aria-label="Rings and earrings placeholder"><img src="moms-product-images\wristwatches.jpg" alt="Wristwatches"></div>
+          <h3>Wristwatches</h3>
+          <p class="price">₦20,000 - ₦60,000</p>
+          <a class="button" href="https://wa.me/2347064344320?text=Hello%2C%20I%20want%20to%20order%20A%20Wristwatches%20" target="_blank" rel="noopener noreferrer">Order</a>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <h2>Visit or contact us</h2>
+      <p>Address: Sapele, Delta State</p>
+      <p>Opening hours: Monday–Saturday, 9:00 AM–6:00 PM</p>
+      <p>Phone: <a href="tel:+2347064344320">+234 706 434 4320</a></p>
+    </div>
+  </footer>
+</body>
+</html>
