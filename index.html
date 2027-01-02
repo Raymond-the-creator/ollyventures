@@ -119,18 +119,63 @@
       font-size: clamp(1.8rem, 5vw, 3rem);
       font-weight: bold;
       text-transform: capitalize;
-     
-      .shop{
-        color: var(--black)
-      }
+    }
 
-      .our{
-        color: var(--muted-gold);
-      }
+    .products-section h2 .shop {
+      color: var(--black);
+    }
 
-      .products{
-        color: var(--green-dark);
-      }
+    .products-section h2 .our {
+      color: var(--muted-gold);
+    }
+
+    .products-section h2 .products {
+      color: var(--green-dark);
+    }
+
+    .info-section {
+      margin-top: 2rem;
+      padding: 1.5rem;
+      border-radius: 10px;
+      background: var(--biege);
+      border: 1px solid var(--line);
+    }
+
+    .info-section h2 {
+      margin: 0 0 0.75rem;
+      font-size: clamp(1.5rem, 4vw, 2rem);
+    }
+
+    .info-section p {
+      margin: 0;
+      color: var(--muted);
+    }
+
+    .info-section .order-cta {
+      margin-top: 1rem;
+    }
+
+    .order-steps,
+    .benefits-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1rem;
+      margin-top: 1rem;
+    }
+
+    .info-card {
+      padding: 1rem;
+      border-radius: 8px;
+      background: var(--soft-green);
+    }
+
+    .info-card h3 {
+      margin: 0 0 0.35rem;
+      font-size: 1.05rem;
+    }
+
+    .info-card p {
+      margin: 0;
     }
 
     .product-grid {
@@ -218,8 +263,13 @@
 
     @media (min-width: 620px) {
       .product-grid {
-        grid-template-columns: repeat(3, minmax(0, 1fr));
+        grid-template-columns: repeat(2, minmax(0, 1fr));
         gap: 1rem;
+      }
+
+      .order-steps,
+      .benefits-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
       }
 
       .photo-placeholder {
@@ -251,74 +301,146 @@
 
   <main id="top">
     <section class="wrap hero" aria-labelledby="welcome">
-      <h1 id="welcome">Quality Singlets, Boxers & Underwear for the Whole Family in Sapele. Order on Whatsapp.</h1>
+      <h1 id="welcome">Quality Singlets, Boxers & Underwear for the Whole Family in Sapele. Order on WhatsApp.</h1>
       <a class="button" href="https://wa.me/2347064344320?text=Hello%2C%20I%20want%20to%20see%20what%20is%20available." target="_blank" rel="noopener noreferrer">Chat with us</a>
     </section>
 
-    <section class="wrap products-section" aria-labelledby="products-heading">
-      <h2 id="products-heading"><span class="shop">Shop</span> <span class="our">our</span> <span class="products">products</span></h2>
+    <section class="wrap products-section" aria-labelledby="all-products-heading">
+      <h2 id="all-products-heading"><span class="shop">Shop</span> <span class="our">our</span> <span class="products">products</span></h2>
       <div class="product-grid">
         <article class="product-card">
-          <div class="photo-placeholder" role="img" aria-label="Singlet placeholder"><img src="moms-product-images\mens-singlet.jpg" alt="Men's Singlet" loading="lazy"></div>
+          <div class="photo-placeholder" role="img" aria-label="Men's singlet"><img src="moms-product-images\mens-singlet.jpg" alt="Men's Singlet"></div>
           <h3>Men's Singlet - White/Black: M, L, XL, XXL</h3>
           <p class="price">₦8,000 - ₦12,000</p>
           <a class="button" href="https://wa.me/2347064344320?text=Hello%2C%20I%20want%20to%20order%20Men%27s%20Singlet.%0ASize%3A%20?" target="_blank" rel="noopener noreferrer">Order</a>
         </article>
 
         <article class="product-card">
-          <div class="photo-placeholder" role="img" aria-label="Boxers placeholder"><img src="moms-product-images\mens-boxers.jpg" alt="Men's Boxers" loading="lazy"></div>
-          <h3>Men's Boxers: M, L, XL, XXL</h3>
+          <div class="photo-placeholder" role="img" aria-label="Men's boxers"><img src="moms-product-images\mens-boxers.jpg" alt="Men's Boxers"></div>
+          <h3>Men's Boxers: S, M, L, XL</h3>
           <p class="price">₦6,000 - ₦10,000</p>
           <a class="button" href="https://wa.me/2347064344320?text=Hello%2C%20I%20want%20to%20order%20Men%27s%20Boxers.%0ASize%3A%20?" target="_blank" rel="noopener noreferrer">Order</a>
         </article>
 
         <article class="product-card">
-          <div class="photo-placeholder" role="img" aria-label="Women's singlet placeholder"><img src="moms-product-images\women-singlets.jpg" alt="Women's Singlet" loading="lazy"></div>
+          <div class="photo-placeholder" role="img" aria-label="Women's singlet"><img src="moms-product-images\women-singlets.jpg" alt="Women's Singlet"></div>
+          <h3>Women's Singlet- White/Black/Multicolor: M, L, XL, XXL</h3>
+          <p class="price">₦4,000 - ₦8,000</p>
+          <a class="button" href="https://wa.me/2347064344320?text=Hello%2C%20I%20want%20to%20order%20Women%27s%20Singlet.%0ASize%3A%20?" target="_blank" rel="noopener noreferrer">Order</a>
+        </article>
+
+        <article class="product-card">
+          <div class="photo-placeholder" role="img" aria-label="Women's underwear"><img src="moms-product-images\women-underwears.jpg" alt="Women's Underwear"></div>
+          <h3>Women's Underwear: S, M, L, XL</h3>
+          <p class="price">₦1,800 - ₦3,000</p>
+          <a class="button" href="https://wa.me/2347064344320?text=Hello%2C%20I%20want%20to%20order%20Women%27s%20Underwear.%0ASize%3A%20?" target="_blank" rel="noopener noreferrer">Order</a>
+        </article>
+
+        <article class="product-card">
+          <div class="photo-placeholder" role="img" aria-label="Children's singlet"><img src="moms-product-images\children-singlets.jpg" alt="Children's Singlet"></div>
+          <h3>Children's Singlet - White: S, M, L, XL</h3>
+          <p class="price">₦3,000 - ₦5,000</p>
+          <a class="button" href="https://wa.me/2347064344320?text=Hello%2C%20I%20want%20to%20order%20Children%27s%20Singlet.%0AGender%3A%20%0AAge%3A%20" target="_blank" rel="noopener noreferrer">Order</a>
+        </article>
+
+        <article class="product-card">
+          <div class="photo-placeholder" role="img" aria-label="Children's underwear"><img src="moms-product-images\children-underwears.jpg" alt="Children's Underwear"></div>
+          <h3>Children's Underwear: S, M, L, XL</h3>
+          <p class="price">₦2,500 - ₦5,000</p>
+          <a class="button" href="https://wa.me/2347064344320?text=Hello%2C%20I%20want%20to%20order%20Children%27s%20Underwear.%0AGender%3A%20%0AAge%3A%20" target="_blank" rel="noopener noreferrer">Order</a>
+        </article>
+
+        <article class="product-card">
+          <div class="photo-placeholder" role="img" aria-label="Necklaces"><img src="moms-product-images\necklaces.jpg" alt="Necklaces"></div>
+          <h3>Necklaces</h3>
+          <p class="price">₦18,000 - ₦50,000</p>
+          <a class="button" href="https://wa.me/2347064344320?text=Hello%2C%20I%20want%20to%20order%20a%20necklace." target="_blank" rel="noopener noreferrer">Order</a>
+        </article>
+
+        <article class="product-card">
+          <div class="photo-placeholder" role="img" aria-label="Earrings"><img src="moms-product-images\earrings.jpg" alt="Earrings"></div>
+          <h3>Earrings</h3>
+          <p class="price">₦10,000 - ₦30,000</p>
+          <a class="button" href="https://wa.me/2347064344320?text=Hello%2C%20I%20want%20to%20order%20earrings." target="_blank" rel="noopener noreferrer">Order</a>
+        </article>
+
+        <article class="product-card">
+          <div class="photo-placeholder" role="img" aria-label="Wristwatches"><img src="moms-product-images\wristwatches.jpg" alt="Wristwatches"></div>
+          <h3>Wristwatches</h3>
+          <p class="price">₦20,000 - ₦60,000</p>
+          <a class="button" href="https://wa.me/2347064344320?text=Hello%2C%20I%20want%20to%20order%20wristwatches." target="_blank" rel="noopener noreferrer">Order</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="wrap products-section" aria-labelledby="products-heading">
+      <h2 id="products-heading"><span class="shop">Best</span> <span class="our">selling</span> <span class="products">products</span></h2>
+      <div class="product-grid">
+        <article class="product-card">
+          <div class="photo-placeholder" role="img" aria-label="Singlet placeholder"><img src="moms-product-images\mens-singlet.jpg" alt="Men's Singlet"></div>
+          <h3>Men's Singlet</h3>
+          <p class="price">₦8,000 - ₦12,000</p>
+          <a class="button" href="https://wa.me/2347064344320?text=Hello%2C%20I%20want%20to%20order%20Men%27s%20Singlet.%0ASize%3A%20?" target="_blank" rel="noopener noreferrer">Order</a>
+        </article>
+
+        <article class="product-card">
+          <div class="photo-placeholder" role="img" aria-label="Boxers placeholder"><img src="moms-product-images\mens-boxers.jpg" alt="Men's Boxers"></div>
+          <h3>Men's Boxers</h3>
+          <p class="price">₦6,000 - ₦10,000</p>
+          <a class="button" href="https://wa.me/2347064344320?text=Hello%2C%20I%20want%20to%20order%20Men%27s%20Boxers.%0ASize%3A%20?" target="_blank" rel="noopener noreferrer">Order</a>
+        </article>
+
+        <article class="product-card">
+          <div class="photo-placeholder" role="img" aria-label="Women's singlet placeholder"><img src="moms-product-images\women-singlets.jpg" alt="Women's Singlet"></div>
           <h3>Women's Singlet</h3>
           <p class="price">₦4,000 - ₦8,000</p>
           <a class="button" href="https://wa.me/2347064344320?text=Hello%2C%20I%20want%20to%20order%20Women%27s%20Singlet.%0ASize%3A%20?" target="_blank" rel="noopener noreferrer">Order</a>
         </article>
 
         <article class="product-card">
-          <div class="photo-placeholder" role="img" aria-label="Women's underwear placeholder"><img src="moms-product-images\women-underwears.jpg" alt="Women's Underwear" loading="lazy"></div>
+          <div class="photo-placeholder" role="img" aria-label="Women's underwear placeholder"><img src="moms-product-images\women-underwears.jpg" alt="Women's Underwear"></div>
           <h3>Women's Underwear</h3>
           <p class="price">₦1,800 - ₦3,000</p>
           <a class="button" href="https://wa.me/2347064344320?text=Hello%2C%20I%20want%20to%20order%20Women%27s%20Underwear.%0ASize%3A%20?" target="_blank" rel="noopener noreferrer">Order</a>
         </article>
 
-        <article class="product-card">
-          <div class="photo-placeholder" role="img" aria-label="Children's singlet placeholder"><img src="moms-product-images\children-singlets.jpg" alt="Children's Singlet" loading="lazy"></div>
-          <h3>Children's Singlet - White: M, L, XL, XXL</h3>
-          <p class="price">₦3,000 - ₦5,000</p>
-          <a class="button" href="https://wa.me/2347064344320?text=Hello%2C%20I%20want%20to%20order%20Children%27s%20Singlet.%0AGender%3A%20%0AAge%3A%20" target="_blank" rel="noopener noreferrer">Order</a>
-        </article>
+      </div>
+    </section>
 
-        <article class="product-card">
-          <div class="photo-placeholder" role="img" aria-label="Children's underwear placeholder"><img src="moms-product-images\children-underwears.jpg" alt="Children's Underwear" loading="lazy"></div>
-          <h3>Children's Underwear: M, L, XL, XXL</h3>
-          <p class="price">₦2,500 - ₦5,000</p>
-          <a class="button" href="https://wa.me/2347064344320?text=Hello%2C%20I%20want%20to%20order%20Children%27s%20Underwear.%0AGender%3A%20%0AAge%3A%20" target="_blank" rel="noopener noreferrer">Order</a>
+    <section class="wrap info-section" aria-labelledby="order-heading">
+      <h2 id="order-heading">How to order on WhatsApp</h2>
+      <p>Use this website to choose what you want, then place your order directly with us on WhatsApp.</p>
+      <div class="order-steps">
+        <article class="info-card">
+          <h3>1. Browse the best sellers</h3>
+          <p>Choose a product from this page and check its listed price range.</p>
         </article>
-
-        <article class="product-card">
-          <div class="photo-placeholder" role="img" aria-label="Necklace placeholder"><img src="moms-product-images\necklaces.jpg" alt="Necklace" loading="lazy"></div>
-          <h3>Necklace</h3>
-          <p class="price">₦18,000 - ₦50,000</p>
-          <a class="button" href="https://wa.me/2347064344320?text=Hello%2C%20I%20want%20to%20order%20A%20Necklace%20" target="_blank" rel="noopener noreferrer">Order</a>
+        <article class="info-card">
+          <h3>2. Tap “Order”</h3>
+          <p>The product button opens WhatsApp with the item name ready in your message.</p>
         </article>
-
-        <article class="product-card">
-          <div class="photo-placeholder" role="img" aria-label="Rings and earrings placeholder"><img src="moms-product-images\earrings.jpg" alt="Rings and Earrings" loading="lazy"></div>
-          <h3>Earrings</h3>
-          <p class="price">₦10,000 - ₦30,000</p>
-          <a class="button" href="https://wa.me/2347064344320?text=Hello%2C%20I%20want%20to%20order%20A%20Earrings%20" target="_blank" rel="noopener noreferrer">Order</a>
+        <article class="info-card">
+          <h3>3. Send your details</h3>
+          <p>Add your size, quantity, and any questions. We’ll confirm availability and arrange your order with you.</p>
         </article>
+      </div>
+      <p class="order-cta"><a class="button" href="https://wa.me/2347064344320?text=Hello%2C%20I%20found%20you%20through%20your%20website%20and%20would%20like%20to%20place%20an%20order." target="_blank" rel="noopener noreferrer">Start an order on WhatsApp</a></p>
+    </section>
 
-        <article class="product-card">
-          <div class="photo-placeholder" role="img" aria-label="Rings and earrings placeholder"><img src="moms-product-images\wristwatches.jpg" alt="Wristwatches" loading="lazy"></div>
-          <h3>Wristwatches</h3>
-          <p class="price">₦20,000 - ₦60,000</p>
-          <a class="button" href="https://wa.me/2347064344320?text=Hello%2C%20I%20want%20to%20order%20A%20Wristwatches%20" target="_blank" rel="noopener noreferrer">Order</a>
+    <section class="wrap info-section" aria-labelledby="why-shop-heading">
+      <h2 id="why-shop-heading">Why shop with Ollyventures?</h2>
+      <div class="benefits-grid">
+        <article class="info-card">
+          <h3>Something for everyone</h3>
+          <p>Find everyday wear and accessories for the whole family in one place.</p>
+        </article>
+        <article class="info-card">
+          <h3>Easy, personal ordering</h3>
+          <p>Ask questions and discuss your order directly with us on WhatsApp.</p>
+        </article>
+        <article class="info-card">
+          <h3>Local to Sapele</h3>
+          <p>Shop with a Sapele-based business and contact us directly for help.</p>
         </article>
       </div>
     </section>
